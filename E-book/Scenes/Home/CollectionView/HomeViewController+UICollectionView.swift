@@ -107,7 +107,7 @@ extension HomeViewController: UICollectionViewDelegate, UICollectionViewDataSour
         let group = NSCollectionLayoutGroup.horizontal(layoutSize: groupSize, subitems: [item])
         let section = NSCollectionLayoutSection(group: group)
         section.orthogonalScrollingBehavior = .groupPaging
-        section.contentInsets = NSDirectionalEdgeInsets(top: 16, leading: 12, bottom: 40, trailing: 12)
+        section.contentInsets = NSDirectionalEdgeInsets(top: 16, leading: 4, bottom: 40, trailing: 4)
         
         let header = createSectionHeader()
         section.boundarySupplementaryItems = [header]

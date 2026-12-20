@@ -46,6 +46,7 @@
 		EB8450262C46939700C2E157 /* UITextField+UIAccountTextField.swift in Sources */ = {isa = PBXBuildFile; fileRef = EB8450252C46939700C2E157 /* UITextField+UIAccountTextField.swift */; };
 		EB859A9F2C4E767100E4950F /* RegisterViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = EB859A9E2C4E767100E4950F /* RegisterViewModel.swift */; };
 		EB8E06D22C6B2278004E5210 /* BookViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = EB8E06D12C6B2278004E5210 /* BookViewController.swift */; };
+		EB9B94452C7DFAE500D5C4D6 /* SearchViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = EB9B94442C7DFAE500D5C4D6 /* SearchViewModel.swift */; };
 		EBD0E8EF2C7CEA8900527025 /* BottomSheetViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = EBD0E8EE2C7CEA8900527025 /* BottomSheetViewController.swift */; };
 		EBD2505B2C662CC500CB6929 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = EBD2505A2C662CC500CB6929 /* Assets.xcassets */; };
 		EBD2505F2C66481400CB6929 /* BooksViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = EBD2505E2C66481400CB6929 /* BooksViewController.swift */; };
@@ -100,6 +101,7 @@
 		EB8450252C46939700C2E157 /* UITextField+UIAccountTextField.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "UITextField+UIAccountTextField.swift"; sourceTree = "<group>"; };
 		EB859A9E2C4E767100E4950F /* RegisterViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RegisterViewModel.swift; sourceTree = "<group>"; };
 		EB8E06D12C6B2278004E5210 /* BookViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BookViewController.swift; sourceTree = "<group>"; };
+		EB9B94442C7DFAE500D5C4D6 /* SearchViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SearchViewModel.swift; sourceTree = "<group>"; };
 		EBD0E8EE2C7CEA8900527025 /* BottomSheetViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BottomSheetViewController.swift; sourceTree = "<group>"; };
 		EBD2505A2C662CC500CB6929 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
 		EBD2505E2C66481400CB6929 /* BooksViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BooksViewController.swift; sourceTree = "<group>"; };
@@ -343,6 +345,7 @@
 			isa = PBXGroup;
 			children = (
 				EBF3F4122C50D3F3000D3208 /* SearchViewController.swift */,
+				EB9B94442C7DFAE500D5C4D6 /* SearchViewModel.swift */,
 			);
 			path = Search;
 			sourceTree = "<group>";
@@ -500,6 +503,7 @@
 				EB62A32E2C48E3C40068FD7B /* UIViewController+HideKeyboard.swift in Sources */,
 				EB117D612C655D38000D2169 /* SectionBackgroundDecorationView.swift in Sources */,
 				EBF3F4152C50D408000D3208 /* MyBooksViewController.swift in Sources */,
+				EB9B94452C7DFAE500D5C4D6 /* SearchViewModel.swift in Sources */,
 				EB1AA9162C5394D4009F86C4 /* HomeResponse.swift in Sources */,
 				EB62A3312C48F8440068FD7B /* LoginViewModel.swift in Sources */,
 				EB2B8F542BD2A5B90024E485 /* WelcomeViewController.swift in Sources */,
